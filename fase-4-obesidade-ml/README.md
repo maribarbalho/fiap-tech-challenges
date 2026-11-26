@@ -1,5 +1,7 @@
 # Fase 4 · Modelo preditivo de obesidade
 
+> **Versão revisada:** [obesidade-modelo-preditivo](https://github.com/maribarbalho/obesidade-modelo-preditivo) refaz este modelo com validação correta (SMOTE dentro da validação cruzada) e separa o desempenho em registros reais e sintéticos. A acurácia de 83% cai para 56,9% nos registros reais. Este notebook fica como registro do trabalho original.
+
 **Contexto:** como equipe de dados de um hospital, desenvolver um modelo de machine learning que ajude médicos e médicas a prever se uma pessoa pode ter obesidade, além de um painel analítico com os principais insights.
 
 ## O que foi feito
