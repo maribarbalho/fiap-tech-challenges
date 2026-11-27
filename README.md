@@ -6,7 +6,7 @@ Projetos desenvolvidos nos Tech Challenges da pós-graduação em Data Analytics
 |---|---|---|
 | [Fase 1](fase-1-vitivinicultura) | Exportação, consumo e produção de vinho | Pandas, análise exploratória, visualização |
 | [Fase 2](fase-2-previsao-ibovespa) | Previsão do fechamento do Ibovespa | Séries temporais, AutoARIMA, XGBoost, LSTM |
-| [Fase 3](fase-3-pnad-covid) | Comportamento da população na pandemia (PNAD COVID-19) | Consultas SQL, Pandas, Plotly |
+| [Fase 3](fase-3-pnad-covid) | Comportamento da população na pandemia (PNAD COVID-19) ([versão revisada](https://github.com/maribarbalho/pnad-covid-analytics)) | Consultas SQL, Pandas, Plotly |
 | [Fase 4](fase-4-obesidade-ml) | Modelo preditivo de obesidade ([versão revisada](https://github.com/maribarbalho/obesidade-modelo-preditivo)) | Pipeline scikit-learn, Random Forest, XGBoost |
 | [Datathon](https://github.com/maribarbalho/datathon) | Estruturação das bases de candidatos, vagas e prospecções | Pandas, JSON |
 

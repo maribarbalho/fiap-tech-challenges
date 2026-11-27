@@ -1,5 +1,7 @@
 # Fase 3 · PNAD COVID-19
 
+> **Versão revisada:** [pnad-covid-analytics](https://github.com/maribarbalho/pnad-covid-analytics) refaz esta análise a partir dos microdados oficiais, com peso amostral e erro-padrão pelo desenho da amostra, e publica uma [análise interativa](https://maribarbalho.github.io/pnad-covid-analytics/). Este notebook fica como registro do trabalho original.
+
 **Contexto:** entender o comportamento da população durante a pandemia para apoiar o planejamento de um hospital em caso de um novo surto.
 
 ## O que foi feito
